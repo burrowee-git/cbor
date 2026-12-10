@@ -19,7 +19,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/x448/float16"
+	"github.com/burrowee-git/float16"
 )
 
 // Unmarshal parses the CBOR-encoded data into the value pointed to by v

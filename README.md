@@ -1,5 +1,7 @@
 <h1>CBOR Codec <a href="https://pkg.go.dev/github.com/fxamacker/cbor/v2"><img src="https://raw.githubusercontent.com/fxamacker/images/refs/heads/master/cbor/go-logo-blue.svg" alt="Go logo" style="height: 1em;" align="right"></a></h1>
 
+> This is `github.com/burrowee-git/cbor/v2`, Burrowee's fork of [fxamacker/cbor](https://github.com/fxamacker/cbor) v2.10.0. It differs from upstream only in its module path and its dependency on `github.com/burrowee-git/float16`; the rest of this README is upstream's.
+
 [fxamacker/cbor](https://github.com/fxamacker/cbor) is a library for encoding and decoding [CBOR](https://www.rfc-editor.org/info/std94) and [CBOR Sequences](https://www.rfc-editor.org/rfc/rfc8742.html).
 
 CBOR is a [trusted alternative](https://www.rfc-editor.org/rfc/rfc8949.html#name-comparison-of-other-binary-) to JSON, MessagePack, Protocol Buffers, etc.&nbsp; CBOR is an Internet&nbsp;Standard defined by [IETF&nbsp;STD&nbsp;94 (RFC&nbsp;8949)](https://www.rfc-editor.org/info/std94) and is designed to be relevant for decades.
@@ -177,7 +179,7 @@ NOTE: When a struct uses `toarray`, the encoder will ignore `omitempty` and `omi
 > 	"encoding/json"
 > 	"fmt"
 >
-> 	"github.com/fxamacker/cbor/v2"
+> 	"github.com/burrowee-git/cbor/v2"
 > )
 >
 > type GrandChild struct {
@@ -231,7 +233,7 @@ NOTE: When a struct uses `toarray`, the encoder will ignore `omitempty` and `omi
 
 ## Quick Start
 
-__Install__: `go get github.com/fxamacker/cbor/v2` and `import "github.com/fxamacker/cbor/v2"`.
+__Install__: `go get github.com/burrowee-git/cbor/v2` and `import "github.com/burrowee-git/cbor/v2"`.
 
 > [!TIP]
 >
@@ -371,7 +373,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/fxamacker/cbor/v2"
+	"github.com/burrowee-git/cbor/v2"
 )
 
 // The `cbor:"-"` tag omits the Type field when encoding to CBOR.
@@ -426,7 +428,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/fxamacker/cbor/v2"
+	"github.com/burrowee-git/cbor/v2"
 )
 
 type GrandChild struct {
@@ -563,7 +565,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/fxamacker/cbor/v2"
+	"github.com/burrowee-git/cbor/v2"
 )
 
 // cborTagNumForEmbeddedJSON is the CBOR tag number 262.
