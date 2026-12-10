@@ -19,7 +19,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/x448/float16"
+	"github.com/burrowee-git/float16"
 )
 
 // Marshal returns the CBOR encoding of v using default encoding options.
