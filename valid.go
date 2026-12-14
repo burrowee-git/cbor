@@ -10,7 +10,7 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/x448/float16"
+	"github.com/burrowee-git/float16"
 )
 
 // SyntaxError is a description of a CBOR syntax error.

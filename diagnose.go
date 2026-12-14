@@ -17,7 +17,7 @@ import (
 	"unicode/utf16"
 	"unicode/utf8"
 
-	"github.com/x448/float16"
+	"github.com/burrowee-git/float16"
 )
 
 // DiagMode is the main interface for CBOR diagnostic notation.
